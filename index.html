@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App</title>
+  <script type="module" defer src="src/account.js"></script>
+</head>
+<body class="md:bg-[url(/src/assets/mountain.jpg)] md:bg-cover ">
+  <div class="pt-8 bg-white min-h-screen md:w-md md:rounded-r-2xl md:shadow-xl/50 group">
+    <div class="flex flex-col  items-center  justify-center gap-2 h-35">
+      <img class="w-25 drop-shadow-md/50" src="src/assets/books.png" alt="Quiz app">
+      <h1 class="text-3xl font-[cartoon] font-extrabold text-orange-500">Quiz App</h1>
+    </div>
+    <div class=" items-center justify-center pr-12 flex flex-col gap-10  h-[40vh]">
+      <form id="login" action="home.html">
+        <p class="font-[apple] font-bold ">Login to your Account </p>
+        <input id="inputLog" class=" [&.invalid]:border [&.invalid]:border-yellow-500 transition bg-gray-50 ml-5 mt-3 py-3 pr-28 pl-4 shadow-md/5 rounded-lg caret-amber-600 outline-0" type="text" placeholder="My Username" autocomplete="nickname" >
+
+      </form>
+      <form id="signup" action="home.html">
+        <p class="font-[apple] font-bold">Create your Account</p>
+        <input id="inputSign" class="[&.invalid]:border [&.invalid]:border-yellow-500 transition bg-gray-50 ml-5 mt-3 py-3 pr-28 pl-4 shadow-md/5 rounded-lg caret-amber-600 outline-0" type="text" placeholder="New Username" autocomplete="nickname">
+      </form>
+    </div>
+    <div class="mt-6 flex justify-center pr-24 gap-2.5">
+      <p class=" group check cursor-pointer" id="svg">
+        <svg class="hidden group-[.check]:block" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v560q0 33-23.5 56.5T760-120H200Zm0-80h560v-560H200v560Z"/></svg>
+        <svg class="group-[.check]:hidden" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q8 0 15 1.5t14 4.5l-74 74H200v560h560v-266l80-80v346q0 33-23.5 56.5T760-120H200Zm261-160L235-506l56-56 170 170 367-367 57 55-424 424Z"/></svg>
+      </p>
+      <p>I agree to the terms and conditions</p>
+    </div>
+    <div class="text-white font-[cartoon] flex justify-center mt-5">
+      <button id="loginBtn" class=" [&.shine]:bg-linear-to-r [&.shine]:from-yellow-400 [&.shine]:to-amber-600 bg-black/50 py-3 px-32 rounded-lg shadow-lg/15 hover:-translate-y-1 active:scale-90 cursor-pointer transition duration-300" type="submit" form="login">Log in</button>
+      <button id="signupBtn" class="[&.shine]:bg-linear-to-r [&.shine]:from-orange-300 [&.shine]:to-amber-600 hidden bg-black/50 py-3 px-32 rounded-lg  shadow-lg/15 hover:-translate-y-1 active:scale-90 cursor-pointer transition duration-300" type="submit" form="signup">Sign up</button>
+    </div>
+    <p id="agreement" class="smalltext text-xs text-center hidden my-1 text-red-500 transition "></p>
+  </div>
+</body>
+</html>

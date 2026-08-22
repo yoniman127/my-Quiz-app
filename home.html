@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomePage</title>
+    <script type="module" defer src="src/home.js"></script>
+</head>
+<body>
+    <ul class="sticky top-0 z-50 bg-white shadow-sm/5 min-h-16 flex items-center justify-center w-full px-5 gap-7 list-none">
+            <li class=""><div class=" size-8 rounded-full bg-linear-to-tr from-amber-300 to-orange-600 shadow-sm/20 flex items-center justify-center">
+                <img width="80%" src="src/assets/fonts/svg/accountface.svg" alt="none">
+            </div></li>
+            <li id="myName" class="mr-auto font-[apple] text-white font-bold text-xs bg-black/40 rounded-full px-4 py-1 md:text-sm">yoni1277</li>
+            <li class="size-5  rounded-full flex items-center justify-center"><img src="src/assets/fonts/svg/icon.svg" alt="search"></li>
+            <li class="size-5 rounded-full flex items-center justify-center hover:scale-110"><a href="index.html" title="logout"><img src="src/assets/fonts/svg/logout.svg" alt="logout"></a></li>
+    </ul>
+    <div class="bg-black/5 p-6">
+        <h1 class="font-[cartoon] text-2xl">Take a Quiz!</h1>
+        <div class="flex gap-5 mt-4">
+            <p class="text-sm bg-green-500 font-[apple] text-white px-4 md:px-7 py-0.5 rounded-full border border-white/50">Elite</p>
+            <p class="text-sm bg-green-500 font-[apple]  text-white px-4 md:px-7 py-0.5 rounded-full border border-white/50">Ad-Free</p>
+            <p class="text-sm bg-green-500 font-[apple] text-white px-4 md:px-7 py-0.5 rounded-full border border-white/50">Secure</p>
+        </div>
+    </div>
+    <ul class="grid grid-cols-[repeat(auto-fit,minmax(300px,1fr))] gap-15 px-10 py-5 list-none">
+        <li class="card flex flex-col justify-between hover:scale-102 shadow-md/20 transition duration-300 overflow-hidden bg-[url(/src/assets/coding.jpg)]">
+            <p class="bg-yellow-300 px-3 py-0.5 rounded-full ml-auto mr-2 mt-2 text-white text-shadow-sm/10  font-[cartoon] text-xs">Most Liked</p>
+            <div class="text-white bg-black/50 pl-3 pb-2 space-y-1">
+                <h3 class="font-[apple]">Javascript Quiz</h3>
+                <p class="font-[google] text-[0.6rem] w-4/5">Face the exact types of JavaScript scope, closure, and asynchronous questions asked by top tech companies!</p>
+                <a href="jscode.html" class="start-quiz hover:bg-green-500 active:scale-90 transition duration-200 cursor-pointer inline-block my-1 font-[cartoon] bg-orange-500 text-[0.8rem] px-3 py-0.5 rounded-full">Start Quiz</a>
+            </div>
+        </li>
+        <li class="card flex flex-col justify-between hover:scale-102 shadow-md/20 transition duration-300 overflow-hidden bg-[url(/src/assets/math.jpg)]">
+            <p class="bg-blue-500 px-3 py-0.5 rounded-full ml-auto mr-2 mt-2 text-white text-shadow-sm/10  font-[cartoon] text-xs">A+ Certified</p>
+            <div class="text-white bg-black/50 pl-3 pb-2 space-y-1">
+                <h3 class="font-[apple]">Algebra Quiz</h3>
+                <p class="font-[google] text-[0.6rem] w-4/5">Master the fundamentals of variables, equations, and coordinate graphing. This quiz breaks down complex algebraic steps.</p>
+                <a href="math.html" class="start-quiz hover:bg-green-500 active:scale-90 transition duration-200 cursor-pointer inline-block my-1 font-[cartoon] bg-orange-500 text-[0.8rem] px-3 py-0.5 rounded-full">Start Quiz</a>
+            </div>
+        </li>
+        <li class="card flex flex-col justify-end hover:scale-102 shadow-md/20 transition duration-300 overflow-hidden bg-[url(/src/assets/english.jpg)]">
+            <div class="text-white bg-black/50 pl-3 pb-2 space-y-1">
+                <h3 class="font-[apple]">English Quiz</h3>
+                <p class="font-[google] text-[0.6rem] w-4/5">You will analyze short, engaging text passages to identify core arguments, tones, and underlying themes.</p>
+                <a href="english.html" class="start-quiz hover:bg-green-500 active:scale-90 transition duration-200 cursor-pointer inline-block my-1 font-[cartoon] bg-orange-500 text-[0.8rem] px-3 py-0.5 rounded-full">Start Quiz</a>
+            </div>
+        </li>
+        <li class="card flex flex-col justify-end hover:scale-102 shadow-md/20 transition duration-300 overflow-hidden bg-[url(/src/assets/superhero.jpg)]">
+            <div class="text-white bg-black/50 pl-3 pb-2 space-y-1">
+                <h3 class="font-[apple]">Marvel Quiz</h3>
+                <p class="font-[google] text-[0.6rem] w-4/5">Step inside the Multiverse and test your knowledge from Spiderman to the latest phases of the MCU. Can you rise to the top?</p>
+                <a href="marvel.html" class="start-quiz hover:bg-green-500 active:scale-90 transition duration-200 cursor-pointer inline-block my-1 font-[cartoon] bg-orange-500 text-[0.8rem] px-3 py-0.5 rounded-full">Start Quiz</a>
+            </div>
+        </li>
+        <li class="card flex flex-col justify-end hover:scale-102 shadow-md/20 transition duration-300 overflow-hidden bg-[url(/src/assets/football.jpg)]">
+            <div class="text-white bg-black/50 pl-3 pb-2 space-y-1">
+                <h3 class="font-[apple]">Ronaldo Quiz</h3>
+                <p class="font-[google] text-[0.6rem] w-4/5">Prove you are a true CR7 historian. Click start to see if you can claim the GOAT title.</p>
+                <button class="hover:bg-green-500 active:scale-90 transition duration-200 cursor-pointer my-1 font-[cartoon] bg-orange-500 text-[0.8rem] px-3 py-0.5 rounded-full">Start Quiz</button>
+            </div>
+        </li>
+        <li class="card flex flex-col justify-between hover:scale-102 shadow-md/20 transition duration-300 overflow-hidden bg-[url(/src/assets/personality.jpg)]">
+            <p class="bg-red-500 px-3 py-0.5 rounded-full ml-auto mr-2 mt-2 text-white text-shadow-sm/10  font-[cartoon] text-xs">Hard Level</p>
+            <div class="text-white bg-black/50 pl-3 pb-2 space-y-1">
+                <h3 class="font-[apple]">Pyscology Quiz</h3>
+                <p class="font-[google] text-[0.6rem] w-4/5">Unmask the hidden psychological traps built into your favorite apps and daily routines</p>
+                <button class="hover:bg-green-500 active:scale-90 transition duration-200 cursor-pointer my-1 font-[cartoon] bg-orange-500 text-[0.8rem] px-3 py-0.5 rounded-full">Start Quiz</button>
+            </div>
+        </li>
+        <li class="card flex flex-col justify-end hover:scale-102 shadow-md/20 transition duration-300 overflow-hidden bg-[url(/src/assets/sumsung.jpg)]">
+            <div class="text-white bg-black/50 pl-3 pb-2 space-y-1">
+                <h3 class="font-[apple]">Nature Quiz</h3>
+                <p class="font-[google] text-[0.6rem] w-4/5">Test your knowledge of bizarre animal adaptations, complex food webs, and the survival secrets of Earth's most resilient creatures.</p>
+                <button class="hover:bg-green-500 active:scale-90 transition duration-200 cursor-pointer my-1 font-[cartoon] bg-orange-500 text-[0.8rem] px-3 py-0.5 rounded-full">Start Quiz</button>
+            </div>
+        </li>
+    </ul>
+    <footer class="bg-black/5 text-center text-sm font-[google] text-gray-600 py-4">
+        <p class="font-bold">&copy;2026 Quiz App</p>
+    </footer>
+</body>
+</html>
